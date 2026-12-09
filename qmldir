@@ -1,0 +1,4 @@
+module zm.omarchyoverriders
+OmarchyOverriders 1.0 OmarchyOverriders.qml
+ShellButton 1.0 ShellButton.qml
+ShellToolTip 1.0 ShellToolTip.qml

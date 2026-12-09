@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "omarchy-overriders",
+  "name": "Omarchy Overriders",
+  "version": "1.0.0",
+  "author": "zm",
+  "description": "A floating panel using QNote's layout and Omarchy styling.",
+  "kinds": ["service", "bar-widget"],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Omarchy Overriders",
+    "description": "Open the Omarchy Overriders panel.",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
